@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Dancing_Script } from "next/font/google";
+// @ts-ignore: CSS module type declarations are handled globally in the project
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 
@@ -21,9 +22,23 @@ const dancing = Dancing_Script({
 
 export const metadata: Metadata = {
   title: "Desa LIDI - Website Resmi Pemerintah Desa",
-  description: "Website resmi Pemerintah Desa LIDI, Kecamatan Rana Mese, Kabupaten Manggarai Timur, Nusa Tenggara Timur. Melayani masyarakat dengan transparan dan profesional.",
-  keywords: ["Desa LIDI", "Pemerintah Desa", "Rana Mese", "Manggarai Timur", "NTT", "Layanan Desa"],
+  description:
+    "Website resmi Pemerintah Desa LIDI, Kecamatan Rana Mese, Kabupaten Manggarai Timur, Nusa Tenggara Timur. Melayani masyarakat dengan transparan dan profesional.",
+  keywords: [
+    "Desa LIDI",
+    "Pemerintah Desa",
+    "Rana Mese",
+    "Manggarai Timur",
+    "NTT",
+    "Layanan Desa",
+  ],
   authors: [{ name: "Pemerintah Desa LIDI" }],
+
+  icons: {
+    icon: "/logo1.png",
+    shortcut: "/logo1.png",
+    apple: "/logo1.png",
+  },
 };
 
 export default function RootLayout({
