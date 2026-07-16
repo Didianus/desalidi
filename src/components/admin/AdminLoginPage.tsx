@@ -129,23 +129,6 @@ export function AdminLoginPage() {
               {loading ? 'Memproses...' : 'Masuk ke Panel Admin'}
             </Button>
           </form>
-
-          {/* Demo credentials */}
-          <div className="mt-6 p-4 bg-emerald-50/70 rounded-xl border border-emerald-100">
-            <p className="text-xs font-semibold text-emerald-800 mb-2 flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5" /> Akun Demo Admin
-            </p>
-            <div className="space-y-1.5 text-xs">
-              <div className="flex items-center justify-between">
-                <span className="text-emerald-700">Administrator</span>
-                <code className="bg-white px-2 py-0.5 rounded text-emerald-700 border border-emerald-200">admin / admin123</code>
-              </div>
-              <div className="flex items-center justify-between">
-                <span className="text-emerald-700">Kepala Desa</span>
-                <code className="bg-white px-2 py-0.5 rounded text-emerald-700 border border-emerald-200">kepala_desa / admin123</code>
-              </div>
-            </div>
-          </div>
         </div>
 
         <p className="text-center text-xs text-gray-400 mt-6">
